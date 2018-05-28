@@ -11,4 +11,4 @@ Ngoài ra, để tẩy trắng răng có hiệu quả không thì việc vệ si
 
 Thứ nhất, không phải ai cũng tùy tiện tẩy trắng răng được. Trước khi tẩy trắng răng, bệnh nhân sẽ được thăm khám cụ thể, kỹ càng. Một số trường hợp nên hạn chế hoặc được chỉ định không tẩy trắng răng vì ảnh hưởng nhiều đến sức khỏe và các vấn đề liên quan. Một số trường hợp như phụ nữ có thai, đang cho con bú, hoặc những người có cấu trúc của thân răng không tốt thì tuyệt đối không nên tẩy trắng răng, vì chắc chắn sẽ bị ảnh hướng tới nướu, tụt lợi hoặc nứt răng…, gây ê buốt và kích thích tủy. Nên đến các nha khoa uy tín để được các bác sĩ xem xét, chỉ định tẩy trắng răng có nên không.
 
-Thứ hai, .... <a href="https://nhakhoahollywood.vn/1001-giai-dap-ve-tay-trang-rang">XEM THÊM TẠI/> 
+Thứ hai, .... <a href="https://nhakhoahollywood.vn/1001-giai-dap-ve-tay-trang-rang">XEM THÊM TẠI /> 
