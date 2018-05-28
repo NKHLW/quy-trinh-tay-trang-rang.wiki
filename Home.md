@@ -1,4 +1,7 @@
 Welcome to the quy-trinh-tay-trang-rang wiki!
+
+<img src="https://imgur.com/a/4RTIvzA"/>
+
 Tẩy trắng răng là phương pháp làm cho răng trắng hơn rất phổ biến hiện nay. Thực hiện tẩy trắng răng cũng có nhiều mặt tích cực lẫn tiêu cực và không phải ai cũng có thể áp dụng phương pháp tẩy trắng răng. Hãy cùng xem giải đáp về tẩy trắng răng qua bài viết tổng kết dưới đây.
 
 ## Quy trình tẩy trắng răng
